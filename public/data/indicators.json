@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T03:28:41+00:00",
+ "generated_at": "2026-12-11T06:03:09+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-12-10T03:28:41+00:00",
+   "fetched_at": "2026-12-11T06:03:09+00:00",
    "message": null
   },
   "rbi": {
@@ -12,7 +12,7 @@
    "message": null,
    "skipped": [],
    "latest_reading": "2026-10-31",
-   "age_days": 40
+   "age_days": 41
   }
  },
  "indicators": [
@@ -4388,12 +4388,12 @@
    "change_unit": "$",
    "id": "crude_basket",
    "mode": "ppac",
-   "value": 96.35,
+   "value": 96.03,
    "unit": "US$ per barrel",
    "period": "Dec 2026 (to date)",
    "compare_value": 93.28,
    "compare_period": "Nov 2026",
-   "change": 3.07,
+   "change": 2.75,
    "source": "PPAC, Crude Oil FOB Price (Indian Basket)",
    "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
    "released": null,
@@ -4810,11 +4810,11 @@
      "date": "2026-12-31",
      "label": "Dec 2026 (to date)",
      "short": "Dec 26",
-     "value": 96.35
+     "value": 96.03
     }
    ],
    "note": "Monthly average FOB price of the crude basket Indian refineries import (Brent Dated as the sweet grade, Oman and Dubai as the sour grade). PPAC does not publish monthly figures for 2022-23 on its site, so that year is a gap.",
-   "updated_at": "2026-12-10T03:28:41+00:00"
+   "updated_at": "2026-12-11T06:03:09+00:00"
   },
   {
    "label": "Crude oil price in rupees",
@@ -21504,14 +21504,14 @@
    "change_unit": "bn",
    "id": "nri_deposits",
    "mode": "rbi",
-   "value": 3.7,
+   "value": 0.7,
    "unit": "US$ bn",
-   "period": "Sep 2026",
-   "compare_value": 0.4,
-   "compare_period": "Sep 2025",
-   "change": 3.3,
+   "period": "Oct 2026",
+   "compare_value": 2.3,
+   "compare_period": "Oct 2025",
+   "change": -1.6,
    "source": "RBI, Developments in India's balance of payments (monthly, from April 2026)",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63974",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
    "released": null,
    "history": [
     {
@@ -21545,6 +21545,12 @@
      "value": 0.4
     },
     {
+     "date": "2025-10-31",
+     "label": "Oct 2025",
+     "short": "Oct 25",
+     "value": 2.3
+    },
+    {
      "date": "2026-05-31",
      "label": "May 2026",
      "short": "May 26",
@@ -21573,10 +21579,16 @@
      "label": "Sep 2026",
      "short": "Sep 26",
      "value": 3.7
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Oct 2026",
+     "short": "Oct 26",
+     "value": 0.7
     }
    ],
    "note": "Net inflow into NRI deposit accounts. RBI's 5 June 2026 measures on NRI deposits drew US$ 119 bn in April to August 2026, against US$ 6 bn a year earlier. Monthly figures exist only for April to August of 2025 and 2026.",
-   "updated_at": "2026-11-13T19:57:06+00:00"
+   "updated_at": "2026-12-11T06:03:09+00:00"
   },
   {
    "label": "External commercial borrowing registrations",
